@@ -1,22 +1,7 @@
 import { Navigation } from '@/components/Navigation';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
-const faculty = [
-  {
-    name: 'Dean',
-    role: 'Project sponsor',
-    detail: 'Faculty of Computer Science',
-    photo: '/images/supervisor.png',
-    objectPosition: 'object-center',
-  },
-  {
-    name: 'Supervisor',
-    role: 'Project advisor',
-    detail: 'Cryptography advisor',
-    photo: '/images/ibra.png',
-    objectPosition: 'object-center',
-  },
-];
+
 
 const contributors = [
   {
