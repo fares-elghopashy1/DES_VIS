@@ -1,7 +1,22 @@
 import { Navigation } from '@/components/Navigation';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
-
+const faculty = [
+  {
+    name: 'Dean',
+    role: 'Project sponsor',
+    detail: 'Faculty of Computer Science',
+    photo: '/images/supervisor.png',
+    objectPosition: 'object-center',
+  },
+  {
+    name: 'Supervisor',
+    role: 'Project advisor',
+    detail: 'Cryptography advisor',
+    photo: '/images/ibra.png',
+    objectPosition: 'object-center',
+  },
+];
 
 const contributors = [
   {
@@ -55,12 +70,7 @@ export default function Team() {
         <h1 className="text-4xl font-bold mb-4 text-gradient-cyber">Project team</h1>
         <p className="text-muted-foreground mb-10">Faculty sponsors and the DES visualizer contributor</p>
 
-        <h2 className="text-xl font-semibold mb-4">Faculty</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-          {faculty.map((member) => (
-            <MemberCard key={member.photo} {...member} />
-          ))}
-        </div>
+ 
 
         <h2 className="text-xl font-semibold mb-4">Contributor</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
